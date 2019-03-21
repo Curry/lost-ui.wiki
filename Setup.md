@@ -7,7 +7,7 @@ Extract file to any location. To run the program, execute `EveProfile.exe`
 
 Mac instructions soon(tm)
 
-## Initial page layout:
+## Initial page layout
 
 ![](https://i.imgur.com/qhZdsSn.png)
 
