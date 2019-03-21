@@ -1,8 +1,9 @@
 [Home](https://github.com/CurryFurious/eve-profile/wiki/)
 
-Using the App:
-* [Setup](https://github.com/CurryFurious/eve-profile/wiki/Setup)
-* [Change Folder](https://github.com/CurryFurious/eve-profile/wiki/Change-Folder)
-* [Import](https://github.com/CurryFurious/eve-profile/wiki/Import)
-* [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking)
-* [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups)
+# Tutorial
+1. [Setup](https://github.com/CurryFurious/eve-profile/wiki/Setup)
+2. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki/Change-Folder)
+3. [Import](https://github.com/CurryFurious/eve-profile/wiki/Import)
+4. [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking)
+5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki/Copying-Settings)
+6. [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups)
