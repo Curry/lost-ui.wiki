@@ -1,5 +1,3 @@
-# Change Folder
-
 You can change this directory at any time by selecting the `Change Folder` Button
 
 ![](https://i.imgur.com/GymV1Uy.png)
