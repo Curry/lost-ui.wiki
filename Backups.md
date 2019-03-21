@@ -14,4 +14,4 @@ By selecting a backup, you will be able to see which characters will be affected
 
 ![](https://i.imgur.com/SHDrNex.png)
 
-After pressing the restore button, the original files will be restored. Each backup is linked to either a character copy operation, or an account copy operation. You can view all the backups at `%localappdata%/CCP/EVE/{drive_folder}/profile_folder/evep/`
+After pressing the restore button, the original files will be restored. Each backup is linked to either a character copy operation, or an account copy operation. You can view all the backups at `%localappdata%/CCP/EVE/{drive_folder}/{profile_folder}/evep/`
