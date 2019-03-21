@@ -35,3 +35,7 @@ You can click the drop down to view all options to select
 After selecting a drive, you can select a specific profile within the drive folder you selected:
 
 ![](https://i.imgur.com/IOjTsoO.png)
+
+Once you select the profile, you can click `Select Folder` to switch to that profile.
+
+![](https://i.imgur.com/v1xwWvA.png)
