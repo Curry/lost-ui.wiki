@@ -28,8 +28,8 @@ After pressing Update, the character settings will be copied. In this example, I
 From the main page, press the Account navigation tab at the top left:
 
 ![](https://i.imgur.com/LKfwBTl.png)
-![](https://i.imgur.com/Bvt8p7O.png)
+![](https://i.imgur.com/oQOIuya.png)
 
-The idea here is the same as the character page. You might be wondering why these numbers have no names with them.
+The idea here is the same as the character page. You might be wondering why some of these accounts have no names with them.
 
 Since I can only read publicly available data, and trying to read the data within the .dat files would be a breach of EVE EULA, I have made a semi-automated process to link characters to accounts, which can be read in the [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking) section. This will only have to be completed once for all accounts.
