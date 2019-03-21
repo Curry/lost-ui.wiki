@@ -1,8 +1,7 @@
-# Eve Profile Walkthrough
-## Pre-Transfer
-### Setup
+# Pre-Transfer
+## Setup
 Download latest release here: [Latest Release](https://github.com/CurryFurious/eve-profile/releases)
 
-## Transferring
-### First Page
+# Transferring
+## First Page
 
