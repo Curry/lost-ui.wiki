@@ -1,7 +1,7 @@
 ## Download
 Download latest release here: [Latest Release](https://github.com/CurryFurious/eve-profile/releases)
 
-Extract file to any location. To run the program, execute `EveProfile.exe`
+Extract file to any location. To run the program, execute `EveProfile.exe`. You may be prompted by windows firewall, you will need to select `More Info`, then `Run Anyways`.
 
 ![](https://i.imgur.com/Lan16Nv.png)
 
