@@ -6,7 +6,8 @@ Hey everyone! This app was developed in the hopes of making my life easier with 
 2. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki/Change-Folder)
 3. [Import](https://github.com/CurryFurious/eve-profile/wiki/Import)
 4. [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking)
-5. [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups)
+5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki/Copying-Settings)
+6. [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups)
 
 
 # FAQ
