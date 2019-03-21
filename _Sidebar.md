@@ -1,3 +1,4 @@
+[Home](https://github.com/CurryFurious/eve-profile/wiki/)
 1. [Setup](https://github.com/CurryFurious/eve-profile/wiki/Setup)
 2. [Import](https://github.com/CurryFurious/eve-profile/wiki/Import)
 3. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki/Change-Folder)
