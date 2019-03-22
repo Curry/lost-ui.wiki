@@ -3,26 +3,26 @@ This app's main purpose is to allow you to copy window position, character setti
 # Character Settings
 Starting from the main page:
 
-![](https://i.imgur.com/jgkg0GW.png)
+![](https://i.imgur.com/lbGgFwH.png)
 
 This is the Character copy page. In the top left, below Primary Character, there is a drop down. This will allow you to select the "Source" character.
 
-![](https://i.imgur.com/WoPm6R1.png)
+![](https://i.imgur.com/pF66YKW.png)
 
 In this drop down, you will have a list of all the characters displayed. By default, if you have no character selected, no actions can occur.
 
-![](https://i.imgur.com/MGj4wYl.png)
+![](https://i.imgur.com/R7Dr8mp.png)
 
 Select the character you have the desired settings on, and want to copy over to the other characters.
 
-![](https://i.imgur.com/zTycsx9.png)
+![](https://i.imgur.com/DN3u8vh.png)
 
 Once you have selected a character, all the characters you can copy these settings to will become enabled. You can click `Select All` to toggle the selection of all characters. After you have selected the characters you want to transfer settings to, simply push `Update Characters`
 
-![](https://i.imgur.com/8wtElay.png)
-![](https://i.imgur.com/3WB406T.png)
+![](https://i.imgur.com/hsM6X2S.png)
+![](https://i.imgur.com/P10Nlhf.png)
 
-After pressing Update, the character settings will be copied. In this example, I am taking `Grath Telkin`'s character settings, and transferring them to `Asher Elias`, `Jibrish`, and `progodlegend`. After every update, the application will make a backup of the pre-existing files, which is covered in the [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups) section.
+After pressing Update, the character settings will be copied. In this example, I am taking `Asher Elias`'s character settings, and transferring them to `Chevis Preston`. After every update, the application will make a backup of the pre-existing files, which is covered in the [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups) section.
 
 # Account Settings
 From the main page, press the Account navigation tab at the top left:
