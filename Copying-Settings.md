@@ -33,3 +33,18 @@ From the main page, press the Account navigation tab at the top left:
 The idea here is the same as the character page. You might be wondering why some of these accounts have no names with them.
 
 Since I can only read publicly available data, and trying to read the data within the .dat files would be a breach of EVE EULA, I have made a semi-automated process to link characters to accounts, which can be read in the [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking) section. This will only have to be completed once for all accounts.
+
+# Account & Character Copying
+If you have linked accounts to characters, you are able to copy both account & character settings at the same time on the `Character` Main page. For this example, here is a sample layout of linked accounts:
+
+![](https://i.imgur.com/0SLOuvk.png)
+
+On the main page, if you select a character that is not linked, the page will not change: 
+
+![](https://i.imgur.com/NXbVq6J.png)
+
+However, if you select a character that has an account linked to it, a new pop-up will appear: 
+
+![](https://i.imgur.com/2RBXsQP.png)
+
+This option will allow you to copy the associated account settings of the primary character to the selected characters, if they are on different accounts. The process after this is same as above, and the backup will still complete, storing the old values for both character & account settings.
