@@ -1,4 +1,4 @@
-# Preface
+# Info
 This app's main purpose is to allow you to copy window position, character settings, overview settings, drone groups, keybinds, etc. from any character to any amount of other characters.
 
 # Tutorial
@@ -12,7 +12,7 @@ This app's main purpose is to allow you to copy window position, character setti
     * [Account Settings](https://github.com/CurryFurious/eve-profile/wiki#account-settings)
     * [Account & Character Settings](https://github.com/CurryFurious/eve-profile/wiki#account--character-settings)
 4. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
-    * [Preface](https://github.com/CurryFurious/eve-profile/wiki#preface-1)
+    * [Preface](https://github.com/CurryFurious/eve-profile/wiki#preface)
     * [Linking Process](https://github.com/CurryFurious/eve-profile/wiki#linking-process)
 6. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backups)
 
