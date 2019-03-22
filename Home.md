@@ -101,7 +101,6 @@ Once the client loads to the main screen, it should be ready to go, but press `E
 ![](https://i.imgur.com/oQOIuya.png)
 
 # Copying Settings
-This app's main purpose is to allow you to copy window position, character settings, overview settings, drone groups, keybinds, etc. from any character to any amount of other characters.
 
 ## Character Settings
 Starting from the main page:
