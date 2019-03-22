@@ -2,12 +2,12 @@
 This app's main purpose is to allow you to copy window position, character settings, overview settings, drone groups, keybinds, etc. from any character to any amount of other characters.
 
 # Tutorial
-1. [Setup](https://github.com/CurryFurious/eve-profile/wiki/Setup)
-2. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki/Change-Folder)
-3. [Import](https://github.com/CurryFurious/eve-profile/wiki/Import)
-4. [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking)
-5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki/Copying-Settings)
-6. [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups)
+1. [Setup](https://github.com/CurryFurious/eve-profile/wiki#setup)
+2. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki#change-folder)
+3. [Import](https://github.com/CurryFurious/eve-profile/wiki#import)
+4. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
+5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki#copying-settings)
+6. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backup)
 
 
 # Setup
