@@ -10,7 +10,7 @@ This app's main purpose is to allow you to copy window position, character setti
 5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki#copying-settings)
     * [Character Settings](https://github.com/CurryFurious/eve-profile/wiki#character-settings)
     * [Account Settings](https://github.com/CurryFurious/eve-profile/wiki#account-settings)
-    * [Character & Account Settings](https://github.com/CurryFurious/eve-profile/wiki#account--character-settings)
+    * [Account & Character Settings](https://github.com/CurryFurious/eve-profile/wiki#account--character-settings)
 4. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
     * [Preface](https://github.com/CurryFurious/eve-profile/wiki#preface-1)
     * [Linking Process](https://github.com/CurryFurious/eve-profile/wiki#linking-process)
