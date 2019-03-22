@@ -180,4 +180,4 @@ After pressing the restore button, the original files will be restored. Each bac
 ### A: I made this app with the hope that it will be cross platform, so I used the Electron framework, as well as Angular 7 for the UI components. The downside to making an app in the Electron environment is that it has to bundle essentially a micro-chrome executable, which takes up a large amount of the file size.
 
 ### Q: What makes this better than other alternatives?
-### A: This allows you to modify profiles from any drive folder, and from any profile within those drive folders, without having to do any renaming of the folders. Additionally, It has ESI integration with character profiles and names instead of spewing character IDs.
+### A: This allows you to modify profiles from any drive folder, and from any profile within those drive folders, without having to do any renaming of the folders. Additionally, It has ESI integration with character profiles and names instead of spewing character IDs. It has general QoL improvements over other profile editors and allows for more advanced operations.
