@@ -108,7 +108,7 @@ Once you have selected a character, all the characters you can copy these settin
 ![](https://i.imgur.com/hsM6X2S.png)
 ![](https://i.imgur.com/P10Nlhf.png)
 
-After pressing Update, the character settings will be copied. In this example, I am taking `Asher Elias`'s character settings, and transferring them to `Chevis Preston`. After every update, the application will make a backup of the pre-existing files, which is covered in the [Backups](https://github.com/CurryFurious/eve-profile/wiki/Backups) section.
+After pressing Update, the character settings will be copied. In this example, I am taking `Asher Elias`'s character settings, and transferring them to `Chevis Preston`. After every update, the application will make a backup of the pre-existing files, which is covered in the [Backups](https://github.com/CurryFurious/eve-profile/wiki#backups) section.
 
 ## Account Settings
 From the main page, press the Account navigation tab at the top left:
