@@ -2,11 +2,18 @@
 This app's main purpose is to allow you to copy window position, character settings, overview settings, drone groups, keybinds, etc. from any character to any amount of other characters.
 
 # Tutorial
-1. [Setup](https://github.com/CurryFurious/eve-profile/wiki#setup)
+1. [Setup](https://github.com/CurryFurious/eve-profile/wiki#setup) 
+    * [Download](https://github.com/CurryFurious/eve-profile/wiki#download)
+    * [Initial Layout](https://github.com/CurryFurious/eve-profile/wiki#initial-page-layout)
 2. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki#change-folder)
 3. [Import](https://github.com/CurryFurious/eve-profile/wiki#import)
 5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki#copying-settings)
+    * [Character Settings](https://github.com/CurryFurious/eve-profile/wiki#character-settings)
+    * [Account Settings](https://github.com/CurryFurious/eve-profile/wiki#account-settings)
+    * [Character & Account Settings](https://github.com/CurryFurious/eve-profile/wiki#account--character-settings)
 4. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
+    * [Preface](https://github.com/CurryFurious/eve-profile/wiki#preface-1)
+    * [Linking Process](https://github.com/CurryFurious/eve-profile/wiki#linking-process)
 6. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backups)
 
 # Setup
@@ -113,7 +120,7 @@ The idea here is the same as the character page. You might be wondering why some
 
 Since I can only read publicly available data, and trying to read the data within the .dat files would be a breach of EVE EULA, I have made a semi-automated process to link characters to accounts, which can be read in the [Linking](https://github.com/CurryFurious/eve-profile/wiki/Linking) section. This will only have to be completed once for all accounts.
 
-## Account & Character Copying
+## Account & Character Settings
 If you have linked accounts to characters, you are able to copy both account & character settings at the same time on the `Character` Main page. For this example, here is a sample layout of linked accounts:
 
 ![](https://i.imgur.com/0SLOuvk.png)
@@ -132,7 +139,7 @@ This option will allow you to copy the associated account settings of the primar
 ## Preface
 Due to how the .dat files are protected under CCP's EULA, There is no way for me to get any information from the `core_user` files in order to see what characters are linked to it. Therefore, I have concocted a way to detect accounts by using the last modified date on the file. Since every time a client is launched and loaded, the account file does get updated, I am able to find the latest modified file. With a little user input, the application will be able to show which characters are on what accounts, and will allow for easier copying of account settings file.
 
-## Linking
+## Linking Process
 To start the linking process, make sure all eve clients are closed. It is imperative that no clients are running, or there is a chance it could link the the wrong account. After this, select the `Link` button at the top.
 
 ![](https://i.imgur.com/k6gmy6K.png)
