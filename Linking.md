@@ -8,12 +8,12 @@ To start the linking process, make sure all eve clients are closed. It is impera
 
 Now this next sequence will be a little more involved than the previous steps. In the drop downs, select up to 3 characters that are on the same account.
 
-![](https://i.imgur.com/LkiCive.png)
+![](https://i.imgur.com/NJQC0B8.png)
 
-Once you have selected the characters, open the account that has those <= 3 characters on it. Make sure it has the same profile as the one that you have currently selected in the top right corner
+Once you have selected the characters, open the account that has the selected characters on it. Make sure it has the same profile as the one that you have currently selected in the top right corner
 
-![](https://i.imgur.com/jfxJRiN.png)
+![](https://i.imgur.com/Hy5m0ZY.png)
 
 Once the client loads to the main screen, it should be ready to go, but press `ESC`, change a setting or two, wait a few seconds, and then revert the changes. This should make your account .dat file modified so that my program can detect it. You can now close the client. Once that's done, press the button that says `Press Me!`. This will now link those characters to the last modified account. These values will persist on any folder/profile you select, so this will only have to be done once per account.
 
-![](https://i.imgur.com/oQOIuya.png)
+![](https://i.imgur.com/Io6GOTZ.png)
