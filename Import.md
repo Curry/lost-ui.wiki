@@ -10,7 +10,7 @@ If there are characters or accounts that are not located in this profile, you wi
 
 ![](https://i.imgur.com/1Ij6O2P.png)
 
-You will get a list of the other profiles from which you can import, and are expandable
+You will get a list of expansion tabs for the other profiles in the same drive directory. Each of these tabs will have the respective characters/accounts on that profile that does not already exist on the current profile.
 
 ![](https://i.imgur.com/kITXLFS.png)
 ![](https://i.imgur.com/rma0FM2.png)
