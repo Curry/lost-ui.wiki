@@ -7,7 +7,7 @@ This app's main purpose is to allow you to copy window position, character setti
 3. [Import](https://github.com/CurryFurious/eve-profile/wiki#import)
 5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki#copying-settings)
 4. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
-6. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backup)
+6. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backups)
 
 # Setup
 ## Download
