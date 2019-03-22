@@ -14,6 +14,6 @@ Once you have selected the characters, open the account that has the selected ch
 
 ![](https://i.imgur.com/Hy5m0ZY.png)
 
-Once the client loads to the main screen, it should be ready to go, but press `ESC`, change a setting or two, wait a few seconds, and then revert the changes. This should make your account .dat file modified so that my program can detect it. You can now close the client. Once that's done, press the button that says `Press Me!`. This will now link those characters to the last modified account. These values will persist on any folder/profile you select, so this will only have to be done once per account.
+Once the client loads to the main screen, it should be ready to go, but press `ESC`, change a setting or two, wait a few seconds, and then revert the changes. This should make your account .dat file modified so that my program can detect it. You can now close the client. Once that's done, press the button that says `Link`. This will now link those characters to the last modified account. These values will persist on any folder/profile you select, so this will only have to be done once per account.
 
 ![](https://i.imgur.com/Io6GOTZ.png)
