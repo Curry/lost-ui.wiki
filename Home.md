@@ -5,16 +5,17 @@ Lost UI's main purpose is to allow you to copy window position, character settin
 1. [Setup](https://github.com/CurryFurious/eve-profile/wiki#setup) 
     * [Download](https://github.com/CurryFurious/eve-profile/wiki#download)
     * [Initial Layout](https://github.com/CurryFurious/eve-profile/wiki#initial-page-layout)
-2. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki#change-folder)
-3. [Import](https://github.com/CurryFurious/eve-profile/wiki#import)
-5. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki#copying-settings)
+1. [Change Folder](https://github.com/CurryFurious/eve-profile/wiki#change-folder)
+1. [Import](https://github.com/CurryFurious/eve-profile/wiki#import)
+1. [Copy Settings](https://github.com/CurryFurious/eve-profile/wiki#copying-settings)
     * [Character Settings](https://github.com/CurryFurious/eve-profile/wiki#character-settings)
     * [Account Settings](https://github.com/CurryFurious/eve-profile/wiki#account-settings)
     * [Account & Character Settings](https://github.com/CurryFurious/eve-profile/wiki#account--character-settings)
-4. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
+1. [Linking](https://github.com/CurryFurious/eve-profile/wiki#linking)
     * [Preface](https://github.com/CurryFurious/eve-profile/wiki#preface)
     * [Linking Process](https://github.com/CurryFurious/eve-profile/wiki#linking-process)
-6. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backups)
+1. [Backups](https://github.com/CurryFurious/eve-profile/wiki#backups)
+1. [Credits](https://github.com/CurryFurious/eve-profile/wiki#credits)
 
 # Setup
 ## Download
@@ -184,6 +185,9 @@ After pressing the restore button, the original files will be restored. Each bac
 
 # Credits
 [Cpt Ashen](https://zkillboard.com/character/1082715597/), my CEO: For pretending to care when I explain the app.
+
 [Charles Jouslain](https://zkillboard.com/character/96024113/): For telling me what the buttons do.
+
 [Tiger Venn Ronuken](https://zkillboard.com/character/97103811/) For giving me 4 pages of feedback.
-[LOST.](https://zkillboard.com/corporation/98469412/)
+
+[LOST.](https://zkillboard.com/corporation/98469412/) is kinda recruiting.
