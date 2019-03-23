@@ -1,5 +1,5 @@
 # Info
-This app's main purpose is to allow you to copy window position, character settings, overview settings, drone groups, keybinds, etc. from any character to any amount of other characters.
+Lost UI's main purpose is to allow you to copy window position, character settings, overview settings, drone groups, keybinds, etc. from any character to any amount of other characters.
 
 # Tutorial
 1. [Setup](https://github.com/CurryFurious/eve-profile/wiki#setup) 
