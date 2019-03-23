@@ -188,6 +188,6 @@ After pressing the restore button, the original files will be restored. Each bac
 
 [Charles Jouslain](https://zkillboard.com/character/96024113/): For telling me what the buttons do.
 
-[Tiger Venn Ronuken](https://zkillboard.com/character/97103811/) For giving me 4 pages of feedback.
+[Tiger Venn Ronuken](https://zkillboard.com/character/97103811/): For giving me 4 pages of feedback.
 
 [LOST.](https://zkillboard.com/corporation/98469412/) is kinda recruiting.
