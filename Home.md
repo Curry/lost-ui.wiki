@@ -181,3 +181,9 @@ After pressing the restore button, the original files will be restored. Each bac
 
 ### Q: What makes this better than other alternatives?
 ### A: This allows you to modify profiles from any drive folder, and from any profile within those drive folders, without having to do any renaming of the folders. Additionally, It has ESI integration with character profiles and names instead of spewing character IDs. It has general QoL improvements over other profile editors and allows for more advanced operations.
+
+# Credits
+[Cpt Ashen](https://zkillboard.com/character/1082715597/), my CEO: For pretending to care when I explain the app.
+[Charles Jouslain](https://zkillboard.com/character/96024113/): For telling me what the buttons do.
+[Tiger Venn Ronuken](https://zkillboard.com/character/97103811/) For giving me 4 pages of feedback.
+[LOST.](https://zkillboard.com/corporation/98469412/)
