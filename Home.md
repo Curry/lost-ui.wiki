@@ -129,7 +129,7 @@ On the main page, if you select a character that is not linked, the page will no
 
 ![](https://i.imgur.com/NXbVq6J.png)
 
-However, after you choose your primary character, and select characters that have linked accounts, a new button will, appear/
+However, after you choose your primary character, and select characters that have linked accounts, a new button will, appear.
 
 ![](https://i.imgur.com/2RBXsQP.png)
 
